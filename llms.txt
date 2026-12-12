@@ -1,0 +1,11 @@
+# Ciencia de datos actuariales
+
+> La matemática, los datos y los sistemas detrás de un seguro: mortalidad y seguros de vida, tarificación no vida con GLM y credibilidad, reservas con triángulos, reaseguro y solvencia, y la tecnología que los pone en marcha: sistemas de pólizas y siniestros, motores de tarificación, plataformas de cálculo actuarial, telemática e IoT y modelos en producción.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/actuaria/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/actuaria/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/actuaria/temario.md)
